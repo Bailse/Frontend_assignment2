@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information</title>
+    <link rel="stylesheet" href="stylesheet_adoptme.css">
+    <script src = "adoptme.js"></script>
+</head>
+<body>
+        <h1>
+            Information
+        </h1>
+        
+        <div id = "input">
+
+            <p> Firstname </p>
+            <input type="text" id = "Firstname1" name="Firstname" placeholder="First Name" >
+
+            <p> Lastname </p>
+            <input type="text" id = "Lastname" name="Lastname" placeholder="Last Name" >
+
+            <p> Tel </p>
+            <input type="text" id = "Tel" name="Tel" placeholder="Tel ex 099-999-9999" >
+
+            <p> Address </p>
+            <textarea id = "Address" name="Address" placeholder="Address" ></textarea>
+
+            <p> Address type </p>
+            <select id = "textarea" name="area" size="3"> 
+                <option value="Dome" selected>Domitory</option>
+                <option value="condominium">Condominium</option>
+                <option value="TownHouse">Town House</option>
+                <option value="House">House</option>
+            </select>
+
+            <p> Styles of Rearing </p>
+            <input type="radio" id = "Indoor" name = "Rearing" value="Indoor" checked>
+            <label for = "Indoor"> Indoor</label>
+
+            <input type="radio" id = "Outdoor" name = "Rearing" value="Outdoor" >
+            <label for = "Indoor"> Outdoor</label>
+
+            <input type="radio" id = "OutdoorandIndoor" name = "Rearing" value="Both" >
+            <label for = "OutdoorandIndoor"> Both </label>
+
+            <p> Amount of adopt </p>
+            <input type="text" id = "adoptnumber" name = "adoptnumber" placeholder="1-100">
+
+            <p> Agree with policy </p>
+            <input type="checkbox" id = "Agree" name = "Agree" >
+            <label for = "Agree"> Agree <br> </label>
+            
+            <br>
+
+            
+            <button type= "button" id="SubmitAdopt" name="SubmitAdopt" onclick="checkcondition();">
+                Submit
+            </button>
+            
+
+            
+
+        </div>
+
+</body>
+</html>

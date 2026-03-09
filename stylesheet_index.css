@@ -1,0 +1,53 @@
+h1 { 
+    color: rgb(0, 0, 0);
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-bottom: 100px;
+}
+
+.info {
+    width: 90%;
+    margin: 20px auto;     
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-bottom: 100px;
+    
+}
+
+#dogtype {
+    font-size: 36px;
+    font-style:initial;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+#dep {
+    font-size: 18px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-display:auto;
+}
+
+
+
+
+
+.picture img{
+    width: 300px;      
+    height: 250px;     
+    object-fit: cover; 
+    border-radius: 8px; 
+
+}
+
+.name {
+    background-color: wheat;
+    display: inline-block;
+}
+
+body {
+    background-color: antiquewhite;
+    background-size: cover;      
+    background-position: center; 
+    background-attachment: fixed; 
+    background-repeat: no-repeat;
+}
